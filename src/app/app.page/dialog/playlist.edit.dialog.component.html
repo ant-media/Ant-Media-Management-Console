@@ -131,20 +131,20 @@
                         <div style="overflow-x: hidden;overflow-y:auto;min-height: 250px;max-height:500px; padding-right:10px;">
                             <div *ngIf="playlistEditing.playListItemList.length!=0" class="row">
                                 <ng-container>
-                                    <div class="col-md-12 col-sm-12 col-xs-12"
+                                    <div class="col-lg-12 col-md-12 col-12"
                                         style="margin-top: 10px; padding-left: 0px;display:flex;align-items: center;">
-                                        <div class="col-xs-6 col-sm-4 text-left">
-                                            <span class="help-block">Name</span>
+                                        <div class="col-6 col-md-4 text-left">
+                                            <span class="form-text">Name</span>
                                         </div>
-                                        <div class="col-xs-2 col-sm-3 text-left">
-                                            <span class="help-block"> Start Time
+                                        <div class="col-2 col-md-3 text-left">
+                                            <span class="form-text"> Start Time
                                             </span>
                                         </div>
-                                        <div class="col-xs-2 col-sm-3 text-left">
-                                            <span class="help-block"> Run Time
+                                        <div class="col-2 col-md-3 text-left">
+                                            <span class="form-text"> Run Time
                                             </span>
                                         </div>
-                                        <div class="col-xs-2 col-sm-2 text-left"><span class="help-block">Actions</span></div>
+                                        <div class="col-2 col-md-2 text-left"><span class="form-text">Actions</span></div>
                                     </div>
                                 </ng-container>
                             </div>
@@ -154,19 +154,19 @@
                                     <div *ngFor="let playlistItem of playlistEditing.playListItemList; let i = index"
                                      
                                         style="margin-bottom: 20px; padding-left: 0px;">
-                                        <div class=" col-md-12 col-sm-12 col-xs-12" style="display:flex;align-items: center;">
-                                            <div class="col-xs-6 col-sm-4 text-left">
+                                        <div class=" col-lg-12 col-md-12 col-12" style="display:flex;align-items: center;">
+                                            <div class="col-6 col-md-4 text-left">
                                                 {{playlistItem.name}}
                                               
                                             </div>
-                                            <div class="col-xs-2 col-sm-3 text-left">
+                                            <div class="col-2 col-md-3 text-left">
                                                 {{getStartTime(i)}}
                                             </div>
-                                            <div class="col-xs-2 col-sm-3 text-left">
+                                            <div class="col-2 col-md-3 text-left">
                                                 {{getFormattedTime(playlistItem.durationInMs-playlistItem.seekTimeInMs)}}
                                             </div>
 
-                                            <div class="col-xs-2 col-sm-2 text-left">
+                                            <div class="col-2 col-md-2 text-left">
                                             
                                                 <button
                                                     (click)="editPlayListItem(i)" title="Edit"
@@ -182,7 +182,7 @@
                                                 </button>
                                             </div>
                                         </div>
-                                        <div class="col-md-12 col-sm-12 col-xs-12 card " *ngIf="editItemIndex == i">
+                                        <div class="col-lg-12 col-md-12 col-12 card " *ngIf="editItemIndex == i">
                                             <div class="card-content">
                                                 <div class="form-group text-left">
                                                     <label>Name:</label>

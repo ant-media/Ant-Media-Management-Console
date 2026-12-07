@@ -4,7 +4,7 @@
         Upload VoD
     </h4>
      
-    <div class="form-group text-left col-sm-12 col-md-12">
+    <div class="form-group text-left col-md-12 col-lg-12">
         <label i18n="@@newVoDName">Name</label>
             <input type="text" name="vodName" i18n-placeholder="@@onvif_url_place_holder" placeholder="VoD Name"
                    class="form-control" [(ngModel)]="fileName" #onvifUrl="ngModel">
@@ -21,12 +21,12 @@
     <br><br>
 
 
-    <div class="form-group text-center col-sm-2 col-md-2">
+    <div class="form-group text-center col-md-2 col-lg-2">
         <input type="file" class="upload" (change)="handleFileInput($event.target.files)"/>
     </div>
 
 
-    <div class="form-group col-sm-12 col-md-12 text-center">
+    <div class="form-group col-md-12 col-lg-12 text-center">
 
         <button [disabled]='!fileselected' (click)="submitUpload()" class="btn btn-fill btn-success"
                     i18n="@@newLiveStreamSaveButton">
