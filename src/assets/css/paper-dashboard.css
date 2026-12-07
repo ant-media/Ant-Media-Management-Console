@@ -5418,28 +5418,29 @@ blockquote small {
   font-style: normal;
 }
 
+/* !important: BS4 text utilities are !important and would override the theme colors */
 .text-muted {
-  color: #cfcfca;
+  color: #cfcfca !important;
 }
 
 .text-primary, .text-primary:hover {
-  color: #5e8283;
+  color: #5e8283 !important;
 }
 
 .text-info, .text-info:hover {
-  color: #429cb6;
+  color: #429cb6 !important;
 }
 
 .text-success, .text-success:hover {
-  color: #54b07d;
+  color: #54b07d !important;
 }
 
 .text-warning, .text-warning:hover {
-  color: #f0a810;
+  color: #f0a810 !important;
 }
 
 .text-danger, .text-danger:hover {
-  color: #b50227;
+  color: #b50227 !important;
 }
 
 .glyphicon {
@@ -6594,6 +6595,7 @@ input[type="file"] > input[type="button"]::-moz-focus-inner {
 
 .ui-slider-handle:focus,
 .navbar-toggle,
+.navbar-toggler,
 input:focus,
 button:focus {
   outline: 0 !important;
@@ -7658,6 +7660,27 @@ form label.radio, form label.checkbox {
   transition-delay: 0s;
 }
 
+/* BS3 base .nav rules the theme relies on; BS4 dropped them */
+.nav > li {
+  position: relative;
+  display: block;
+}
+.nav > li > a {
+  position: relative;
+  display: block;
+  padding: 10px 15px;
+}
+.caret {
+  display: inline-block;
+  width: 0;
+  height: 0;
+  margin-left: 2px;
+  vertical-align: middle;
+  border-top: 4px solid;
+  border-right: 4px solid transparent;
+  border-left: 4px solid transparent;
+}
+
 .nav > li > a:hover,
 .nav > li > a:focus {
   background-color: transparent;
@@ -7919,7 +7942,8 @@ form label.radio, form label.checkbox {
   background-color: transparent;
 }
 
-.navbar-toggle {
+.navbar-toggle,
+.navbar-toggler {
   margin-top: 19px;
   margin-bottom: 19px;
   border: 0;
@@ -8014,6 +8038,7 @@ form label.radio, form label.checkbox {
 }
 
 .card {
+  border: 0;
   border-radius: 6px;
   box-shadow: 0 2px 2px rgba(204, 197, 185, 0.5);
   background-color: #FFFFFF;
@@ -8045,6 +8070,8 @@ form label.radio, form label.checkbox {
 }
 .card .card-header {
   padding: 20px 15px 0px;
+  background-color: transparent;
+  border-bottom: 0;
   position: relative;
   border-radius: 3px 3px 0 0;
   z-index: 3;
@@ -8116,6 +8143,8 @@ form label.radio, form label.checkbox {
 }
 .card .card-footer {
   padding: 0 15px 15px;
+  background-color: transparent;
+  border-top: 0;
 }
 .card .card-footer .social-line .btn:first-child {
   border-radius: 0 0 0 6px;
@@ -9345,6 +9374,9 @@ form label.radio, form label.checkbox {
   padding: 10px 15px;
 }
 .dropdown-menu > li > a {
+  display: block;
+  clear: both;
+  white-space: nowrap;
   color: #66615b;
   font-size: 14px;
   padding: 10px 15px;

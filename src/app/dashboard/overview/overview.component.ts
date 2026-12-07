@@ -71,7 +71,7 @@ export class OverviewComponent implements OnInit {
 
     public gpuUsageInfo = Array();;
 
-    public gpuUsageClass = "col-sm-offset-4 col-sm-4";
+    public gpuUsageClass = "offset-md-4 col-md-4";
     public dbAverageQueryTimeMs: number;
 
 
@@ -267,13 +267,13 @@ export class OverviewComponent implements OnInit {
              this.gpuUsageInfo = data["gpuUsageInfo"];
 
              if (this.gpuUsageInfo.length == 1) {
-                this.gpuUsageClass = "col-sm-offset-4 col-sm-4";
+                this.gpuUsageClass = "offset-md-4 col-md-4";
              }
              else if (this.gpuUsageInfo.length == 2) {
-                this.gpuUsageClass = "col-sm-offset-2 col-sm-4";
+                this.gpuUsageClass = "offset-md-2 col-md-4";
              }
              else if (this.gpuUsageInfo.length >= 3) {
-                this.gpuUsageClass = "col-sm-4";
+                this.gpuUsageClass = "col-md-4";
              }
 
 
