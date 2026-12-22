@@ -66,7 +66,7 @@ export class LoginComponent implements OnInit{
         this.logout();
 
         var navbar : HTMLElement = this.element.nativeElement;
-        this.toggleButton = navbar.getElementsByClassName('navbar-toggle')[0];
+        this.toggleButton = navbar.getElementsByClassName('navbar-toggler')[0];
 
         setTimeout(function(){
             // after 1000 ms we add the class animated to the login/register card

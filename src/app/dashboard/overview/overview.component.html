@@ -1,22 +1,22 @@
 <div class="main-content">
     <div class="container-fluid">
         <div class="row">
-            <div class="col-lg-4 col-sm-4">
+            <div class="col-xl-4 col-md-4">
                 <div class="card">
                     <div class="card-content">
                         <div class="row">
-                            <div class="col-xs-2">
+                            <div class="col-2">
                                 <div class="icon-big icon-danger text-center">
                                     <i class="ti-dashboard"></i>
                                 </div>
                             </div>
-                            <div class="col-xs-5" style="padding-right: 0px;">
+                            <div class="col-5" style="padding-right: 0px;">
                                 <div class="numbers">
                                     <p i18n="@@cpuLoadLabel">System CPU</p>
                                     {{systemCpuLoad}}%
                                 </div>
                             </div>
-                            <div class="col-xs-5" matTooltip="Ant Media Server CPU Load">
+                            <div class="col-5" matTooltip="Ant Media Server CPU Load">
                                 <div class="numbers">
                                     <p i18n="@@cpuLoadLabel">AMS CPU</p>
                                     {{processCpuLoad}}%
@@ -26,16 +26,16 @@
                     </div>
                 </div>
             </div>
-            <div class="col-lg-4 col-sm-4">
+            <div class="col-xl-4 col-md-4">
                 <div class="card">
                     <div class="card-content">
                         <div class="row">
-                            <div class="col-xs-2">
+                            <div class="col-2">
                                 <div class="icon-big icon-warning text-center">
                                     <i class="ti-server"></i>
                                 </div>
                             </div>
-                            <div class="col-xs-10" >
+                            <div class="col-10" >
                                 <div class="numbers" >
                                     <p i18n="@@cpuLoadLabel" matTooltip="Max acceptable value: 100ms">DB Average Query Time</p>
                                     {{dbAverageQueryTimeMs}}ms
@@ -45,16 +45,16 @@
                     </div>
                 </div>
             </div>
-            <div class="col-lg-4 col-sm-4">
+            <div class="col-xl-4 col-md-4">
                 <div class="card">
                     <div class="card-content">
                         <div class="row">
-                            <div class="col-xs-2">
+                            <div class="col-2">
                                 <div class="icon-big icon-success text-center">
                                     <i class="ti-video-camera"></i>
                                 </div>
                             </div>
-                            <div class="col-xs-10">
+                            <div class="col-10">
                                 <div class="numbers">
                                     <p i18n="@@liveStreamCountLabel">Active Live Streams</p>
                                     {{liveStreamSize}}
@@ -66,7 +66,7 @@
             </div>
         </div>
         <div class="row">
-            <div class="col-lg-4 col-sm-4">
+            <div class="col-xl-4 col-md-4">
                 <div class="card card-circle-chart">
                     <div class="card-header text-center">
                         <h5 class="card-title" i18n="@@diskUsageLabel">System Disk</h5>
@@ -77,7 +77,7 @@
                     </div>
                 </div>
             </div>
-            <div class="col-lg-4 col-sm-4">
+            <div class="col-xl-4 col-md-4">
                 <div class="card card-circle-chart">
                     <div class="card-header text-center">
                         <h5 class="card-title" i18n="@@jvmNativeUsageLabel">System Memory</h5>
@@ -88,7 +88,7 @@
                     </div>
                 </div>
             </div>
-            <div class="col-lg-4 col-sm-4">
+            <div class="col-xl-4 col-md-4">
                 <div class="card card-circle-chart">
                     <div class="card-header text-center">
                         <h5 class="card-title" i18n="@@serverMemoryUsageLabel">JVM Heap Memory</h5>
@@ -114,25 +114,25 @@
                     <div class="card-content">
                         <div class="row">
                             
-                            <div class="col-xs-3">
+                            <div class="col-3">
                                 <div class="numbers" style="text-align:center">
                                     <p>GPU</p>
                                     {{gpuInfo.gpuUtilization}}%
                                 </div>
                             </div>
-                            <div class="col-xs-3">
+                            <div class="col-3">
                                 <div class="numbers" style="text-align:center">
                                     <p>Encoder</p>
                                     {{gpuInfo.gpuEncoderUtilization}}%
                                 </div>
                             </div>
-                            <div class="col-xs-3">
+                            <div class="col-3">
                                 <div class="numbers" style="text-align:center">
                                     <p>Decoder</p>
                                     {{gpuInfo.gpuDecoderUtilization}}%
                                 </div>
                             </div>
-                            <div class="col-xs-3">
+                            <div class="col-3">
                                 <div class="numbers" style="text-align:center">
                                     <p>Memory</p>
                                     {{gpuInfo.memoryUtilization}}%
@@ -144,7 +144,7 @@
             </div>
         </div>
         <div class="row">
-            <div class="col-md-12">
+            <div class="col-lg-12">
 
                 <div class="card">
                     <div style="padding-top:15px">
@@ -174,7 +174,7 @@
                                 <label>WAR File</label>
                                 <input type="file" class="upload" (change)="handleWarFileInput($event.target.files)"
                                     accept=".war" />
-                                <small class="help-block">This field is optional. If you have a custom app in a .war
+                                <small class="form-text">This field is optional. If you have a custom app in a .war
                                     format, you may install by uploading.</small>
 
                             </div>

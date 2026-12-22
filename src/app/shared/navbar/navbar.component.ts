@@ -36,7 +36,7 @@ export class NavbarComponent implements OnInit{
         this.listTitles = ROUTES.filter(listTitle => listTitle);
 
         var navbar : HTMLElement = this.element.nativeElement;
-        this.toggleButton = navbar.getElementsByClassName('navbar-toggle')[0];
+        this.toggleButton = navbar.getElementsByClassName('navbar-toggler')[0];
         if($('body').hasClass('sidebar-mini')){
             misc.sidebar_mini_active = true;
         }

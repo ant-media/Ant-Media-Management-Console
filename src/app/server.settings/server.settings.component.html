@@ -1,7 +1,7 @@
 <div class="main-content">
     <div class="container-fluid">
         <div class="row">
-            <div class="col-lg-12 col-sm-12">
+            <div class="col-xl-12 col-md-12">
                 <div class="card">
                     <div class="card-content">
 
@@ -31,22 +31,22 @@
                                         <fieldset >
 
                                             <div class="form-group text-left" *ngIf="!serverSettings.buildForMarket && isEnterpriseEdition" >
-                                                <label class="col-sm-2 control-label">License Status</label>
+                                                <label class="col-md-2 control-label">License Status</label>
 
-                                                <div class="col-sm-10" *ngIf="licenseStatusReceiving">
+                                                <div class="col-md-10" *ngIf="licenseStatusReceiving">
                                                     <p class="form-control-static text-left"> <i class="fa fa-spinner fa-pulse fa-1x fa-fw"  aria-hidden="true"></i> Please wait..</p>
                                                 </div>
 
-                                                <div class="col-sm-10" *ngIf="!licenseStatusReceiving && (licenseStatus ==='Invalid' || licenseStatus ==='Suspended' || licenseStatus ==='Expired' || licenseStatus ==='Trial expired') ">
+                                                <div class="col-md-10" *ngIf="!licenseStatusReceiving && (licenseStatus ==='Invalid' || licenseStatus ==='Suspended' || licenseStatus ==='Expired' || licenseStatus ==='Trial expired') ">
                                                     <p class="form-control-static text-left">  <i class="fa fa-circle text-muted" style="color: #98000d"></i> {{licenseStatus}}
                                                     </p>
                                                     <small class="form-control-static">{{licenseStatusExplaination}}</small> 
                                                 </div>
-                                                <div class="col-sm-10" *ngIf="!licenseStatusReceiving && licenseStatus ==='Getting license status' ">
+                                                <div class="col-md-10" *ngIf="!licenseStatusReceiving && licenseStatus ==='Getting license status' ">
                                                     <p class="form-control-static text-left">  <i class="fa fa-spinner fa-pulse fa-1x fa-fw"  aria-hidden="true"></i> {{licenseStatus}}..</p>
                                                 </div>
 
-                                                <div class="col-sm-10" *ngIf="!licenseStatusReceiving && licenseStatus ==='Valid'">
+                                                <div class="col-md-10" *ngIf="!licenseStatusReceiving && licenseStatus ==='Valid'">
                                                     <p class="form-control-static text-left">  <i class="ti-check " style="color:#199826;font-size: 1.1em"></i>
                                                         Owner : {{currentLicence.owner}} | Until :  {{currentLicence.endDate}} {{_messageReceived}}</p>
                                                 </div>                            
@@ -56,8 +56,8 @@
 
                                         <fieldset *ngIf="!serverSettings.buildForMarket && isEnterpriseEdition " >
                                             <div class="form-group"  >
-                                                <label class="col-sm-2 control-label">License Key</label>
-                                                <div class="col-sm-10 text-left" >
+                                                <label class="col-md-2 control-label">License Key</label>
+                                                <div class="col-md-10 text-left" >
 
                                                     <input type="text" required minlength="1" name="licenseKey"
                                                            placeholder="Write your license key"
@@ -74,9 +74,9 @@
                                         
                                         <fieldset>
                                             <div class="form-group" >
-                                                <label class="col-sm-2 control-label">Log Status</label>
+                                                <label class="col-md-2 control-label">Log Status</label>
     
-                                                <div class="col-sm-10">
+                                                <div class="col-md-10">
     
                                                     <select  type="text"  [name]="'resolutionHeight'" (ngModelChange)="logLevelChanged($event)" [(ngModel)]="serverSettings.logLevel"
                                                              class="dropdown-toggle form-control" required>
@@ -92,13 +92,13 @@
 
                                         <fieldset *ngIf="isEnterpriseEdition && !serverSettings.buildForMarket  && currentLicence.type ==='hourly'"> <!-- -->
                                             <div class="form-group"  >
-                                                <label class="col-sm-2 control-label">Hour Used <a
+                                                <label class="col-md-2 control-label">Hour Used <a
                                                     href="https://license.antmedia.io/?licenseId={{serverSettings.licenceKey}}"
                                                     target="_blank"
                                                     matTooltip="Please click it for more usage detail">
                                                     <i class="fa fa-info-circle"></i></a>
                                                     </label>
-                                                <div class="col-sm-10 text-left" >
+                                                <div class="col-md-10 text-left" >
                                                     <p class="form-control-static text-left"> <i class="ti-alarm-clock" style="color:#199826;font-size: 1.1em"  aria-hidden="true"></i>  {{currentLicence.hourUsed}} </p>
                                                 </div>
                                             </div>
@@ -347,8 +347,8 @@
                                     <form class="form-horizontal" >     
                                         <fieldset>
                                             <div class="form-group" >
-                                                <label class=" col-sm-2 control-label">SSL Status</label>
-                                                <div class="col-sm-10 ">
+                                                <label class=" col-md-2 control-label">SSL Status</label>
+                                                <div class="col-md-10 ">
                                                     <p *ngIf="!serverSettings.sslEnabled" class="form-control-static text-left">  <i class="fa fa-times" style="color: #98000d"></i> Inactive</p>
                                                     <p *ngIf="serverSettings.sslEnabled" class="form-control-static text-left">  <i class="fa fa-check" style="color: #199826"></i> Active
 
@@ -367,9 +367,9 @@
                                         <ng-container  *ngIf="sslFormActive">
                                         <fieldset>
                                             <div class="form-group" >
-                                                <label class="col-sm-2 control-label">Type</label>
+                                                <label class="col-md-2 control-label">Type</label>
     
-                                                <div class="col-sm-10">
+                                                <div class="col-md-10">
     
                                                     <select #sslConfigurationSelect  type="text"  [name]="'configurationType'" (ngModelChange)="sslConfigurationChanged($event)" [(ngModel)]="sslConfType"
                                                              class="dropdown-toggle form-control" required>
@@ -390,13 +390,13 @@
                                         <div class="form-group" >
 
                                         <fieldset>
-                                                <label class="col-sm-2 control-label">Domain (FQDN)</label>
+                                                <label class="col-md-2 control-label">Domain (FQDN)</label>
 
-                                                <div class="col-sm-10" *ngIf="sslConfType == getSslConfigurationTypeName(ConfigurationTypes.ANTMEDIA_SUBDOMAIN)">
+                                                <div class="col-md-10" *ngIf="sslConfType == getSslConfigurationTypeName(ConfigurationTypes.ANTMEDIA_SUBDOMAIN)">
                                                     <p class="form-control-static text-left">Subdomain of antmedia.cloud will be automatically allocated for you</p>
                                                 </div>
                                 
-                                                <div class="col-sm-10" *ngIf="sslConfType == getSslConfigurationTypeName(ConfigurationTypes.CUSTOM_DOMAIN) || sslConfType == getSslConfigurationTypeName(ConfigurationTypes.CUSTOM_CERTIFICATE)">
+                                                <div class="col-md-10" *ngIf="sslConfType == getSslConfigurationTypeName(ConfigurationTypes.CUSTOM_DOMAIN) || sslConfType == getSslConfigurationTypeName(ConfigurationTypes.CUSTOM_CERTIFICATE)">
                                                     <input type="text" required minlength="1" name="sslDomain"
                                                     placeholder="Type your domain"
                                                     class="form-control"
@@ -411,9 +411,9 @@
                                             <fieldset>
                                                 <div class="form-group"  >
                                                     <div >
-                                                        <label class="col-sm-2 control-label">Full Chain File(.crt or .pem)</label>
+                                                        <label class="col-md-2 control-label">Full Chain File(.crt or .pem)</label>
         
-                                                        <div class="col-sm-5" >
+                                                        <div class="col-md-5" >
                                                             <input #sslFileInput type="file"
                                                                    id="fullChainFileInput"
                                                                    (change)="handleSslCertificateFileInput($event)">
@@ -425,9 +425,9 @@
                                                 <div class="form-group"  >
                                                     
                                                     <div >
-                                                        <label class="col-sm-2 control-label">Key File(.key or .pem)</label>
+                                                        <label class="col-md-2 control-label">Key File(.key or .pem)</label>
         
-                                                        <div class="col-sm-5" >
+                                                        <div class="col-md-5" >
                                                             <input #sslFileInput type="file"
                                                                    id="keyFileInput"
                                                                    (change)="handleSslCertificateFileInput($event)">
@@ -442,9 +442,9 @@
                                                 <div class="form-group"  >
                                                     
                                                     <div >
-                                                        <label class="col-sm-2 control-label">Chain File(.crt or .pem)</label>
+                                                        <label class="col-md-2 control-label">Chain File(.crt or .pem)</label>
         
-                                                        <div class="col-sm-5" >
+                                                        <div class="col-md-5" >
                                                             <input #sslFileInput type="file"
                                                                    id="chainFileInput"
                                                                    (change)="handleSslCertificateFileInput($event)">

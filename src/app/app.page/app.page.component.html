@@ -2,7 +2,7 @@
     <div class="container-fluid">
         <div class="row">
 
-            <div class="col-lg-12 col-sm-12">
+            <div class="col-xl-12 col-md-12">
 
                 <div *ngIf="!isEnterpriseEdition" class="isEnterprise text-center"><label>Get <a target="_blank"
                             href="https://antmedia.io/#contact">Enterprise Edition</a> for Ultra Low Latency
@@ -10,7 +10,7 @@
 
             </div>
 
-            <div class="col-lg-12 col-sm-12">
+            <div class="col-xl-12 col-md-12">
 
                 <div class="card">
                     <div class="card-content">
@@ -102,12 +102,12 @@
                                             </div>
 
                                             <div class="form-group text-left" *ngIf="videoServiceEndpoints.length>0">
-                                                <label class="col-sm-12" style="padding-left:0px"
+                                                <label class="col-md-12" style="padding-left:0px"
                                                     i18n="@@newLiveStreamSocialShare">Share</label>
                                                 <ng-container
                                                     *ngFor="let endpoint of videoServiceEndpoints; let i = index">
 
-                                                    <div class="col-sm-4 text-left checkbox vcenter"
+                                                    <div class="col-md-4 text-left checkbox vcenter"
                                                         style="margin-top:5px">
 
                                                         <input [id]="endpoint.id" [name]="endpoint.id" type="checkbox"
@@ -387,12 +387,12 @@
                                             </div>
 
                                             <div class="form-group text-left" *ngIf="videoServiceEndpoints.length>0">
-                                                <label class="col-sm-12" style="padding-left:0px"
+                                                <label class="col-md-12" style="padding-left:0px"
                                                     i18n="@@newLiveStreamSocialShare">Share</label>
                                                 <ng-container
                                                     *ngFor="let endpoint of videoServiceEndpoints; let i = index">
 
-                                                    <div class="col-sm-4 text-left checkbox vcenter"
+                                                    <div class="col-md-4 text-left checkbox vcenter"
                                                         style="margin-top:5px">
 
                                                         <input [id]="endpoint.id" [name]="endpoint.id" type="checkbox"
@@ -448,7 +448,7 @@
                                             <div class="form-group">
 
                                                 <div class="row text-left">
-                                                    <div class="col-sm-12 col-md-12">
+                                                    <div class="col-md-12 col-lg-12">
                                                         <div>
                                                             <label i18n="@@newLiveStreamName">Playlist Name*</label>
                                                             <input type="text" required minlength="4" name="playlistName"
@@ -477,16 +477,16 @@
                                                         </div>
 
                                                         <div *ngIf="liveBroadcast.playListItemList.length!=0">
-                                                            <div class="col-xs-3 col-sm-3 text-left">
-                                                                <span class="help-block"
+                                                            <div class="col-3 col-md-3 text-left">
+                                                                <span class="form-text"
                                                                     >Name</span>
                                                             </div>
-                                                            <div class="col-xs-6 col-sm-6 text-left">
-                                                                <span class="help-block"
+                                                            <div class="col-6 col-md-6 text-left">
+                                                                <span class="form-text"
                                                                     >URL</span>
                                                             </div>
-                                                            <div class="col-xs-3 col-sm-3 text-left">
-                                                                <span class="help-block"> Start Offset
+                                                            <div class="col-3 col-md-3 text-left">
+                                                                <span class="form-text"> Start Offset
                                                                 <small style="font-size: 12px;">(HH:MM:SS)</small></span>
                                                             </div>
                                                         </div>
@@ -494,24 +494,24 @@
                                                         <div *ngIf="liveBroadcast.playListItemList.length!=0" class="row">
                                                             <ng-container>
                                                                 <div *ngFor="let playlistItem of liveBroadcast.playListItemList; let i = index"
-                                                                    class="col-md-12 col-sm-12 col-xs-12"
+                                                                    class="col-lg-12 col-md-12 col-12"
                                                                     style="margin-bottom: 20px">
 
-                                                                    <div class="col-xs-3 col-sm-3 text-left">
+                                                                    <div class="col-3 col-md-3 text-left">
                                                                         <input minlength="4" type="text"
                                                                         class="form-control" [name]="'streamName'+i"
                                                                         [(ngModel)]="playlistItem.name"
                                                                          />
                                                                     </div>
 
-                                                                    <div class="col-xs-6 col-sm-6 text-left">
+                                                                    <div class="col-6 col-md-6 text-left">
                                                                         <input minlength="4" type="text"
                                                                             class="form-control" [name]="'streamUrl'+i"
                                                                             [(ngModel)]="playlistItem.streamUrl"
                                                                              />
                                                                     </div>
 
-                                                                    <div class="col-xs-2 col-sm-2 text-left">
+                                                                    <div class="col-2 col-md-2 text-left">
                                                                         <input  type="text" class="form-control" [name]="'streamUrlSeekTimeMs'+i" value="00:00:00" (change)="seekTimeChanged($event.target.value, i)" />
                                                     
                                                                         <small *ngIf="!isTimeFormatCorrect(i)" class="text-danger">
@@ -519,7 +519,7 @@
                                                                         </small>
                                                                     </div>
 
-                                                                    <div class="col-xs-1 col-sm-1 text-left">
+                                                                    <div class="col-1 col-md-1 text-left">
                                                                         <button (click)="deletePlaylistItem(i)"
                                                                             class="btn btn-icon btn-simple btn-danger btn-minus"
                                                                             type="button">
@@ -641,7 +641,7 @@
 
                                                         </div>
 
-                                                        <div class="col-xs-12">
+                                                        <div class="col-12">
                                                             <div class="checkbox">
                                                                 <input [(ngModel)]="scheduleToStart" id="scheduleToStart" name="scheduleToStart"
                                                                     (change)="scheduleToStartChanged($event.target.checked)" type="checkbox">
@@ -655,7 +655,7 @@
                                                         </div>
 
                                                         <div>
-                                                            <div class="col-xs-12">
+                                                            <div class="col-12">
                                                                 <div class="checkbox">
                                                                     <input
                                                                             [(ngModel)]="liveBroadcast.playlistLoopEnabled"
@@ -870,14 +870,14 @@
 
                                                     <div style="font-size: 1.1em">
 
-                                                        <ul class="nav navbar-right" >
+                                                        <ul class="nav float-right" >
                                                             <li (click)="contextDropdownClicked()" class="dropdown">
                                                                 <a href="#" class="dropdown-toggle btn-magnify"
                                                                     data-toggle="dropdown">
                                                                     <i class="ti-menu-alt"></i>
                                                                     <span class="notification"></span>
                                                                     <b class="caret"></b>
-                                                                    <p class="hidden-md hidden-lg">
+                                                                    <p class="d-lg-none">
                                                                     </p>
                                                                 </a>
                                                                 <ul class="dropdown-menu">
@@ -1232,14 +1232,14 @@
                                                     class="text-right">
 
                                                 <div style="font-size: 1.1em">
-                                                    <ul class="nav navbar-right"  >
+                                                    <ul class="nav float-right"  >
                                                         <li (click)="contextDropdownClicked()" class="dropdown">
                                                             <a href="#" class="dropdown-toggle btn-magnify"
                                                                 data-toggle="dropdown">
                                                                 <i class="ti-menu-alt"></i>
                                                                 <span class="notification"></span>
                                                                 <b class="caret"></b>
-                                                                <p class="hidden-md hidden-lg">
+                                                                <p class="d-lg-none">
                                                                 </p>
                                                             </a>
                                                             <ul class="dropdown-menu">
@@ -1323,7 +1323,7 @@
                             </div>
 
                             <div *ngIf="appSettings" class="tab-pane" id="settings">
-                                <div class="col-sm-12"  style="text-align: right">
+                                <div class="col-md-12"  style="text-align: right">
                                     <select type="button" (change)="settingModeChanged($event.target.value)"  i18n="@@settingMode" class="btn dropdown-toggle" data-size="2">
                                         <option value="setByForm">Basic</option>
                                         <option value="setByJson">Advanced</option>
@@ -1334,14 +1334,14 @@
                                     method="post">
                                     <div class="row">
 
-                                        <div class="col-sm-12 col-md-12">
-                                            <div class="col-sm-12 col-md-6">
+                                        <div class="col-md-12 col-lg-12">
+                                            <div class="col-md-12 col-lg-6">
 
                                             </div>
-                                            <div class="col-sm-12 col-md-6">
+                                            <div class="col-md-12 col-lg-6">
                                                
                                             </div>
-                                            <div class="col-sm-12 col-md-6">
+                                            <div class="col-md-12 col-lg-6">
                                                 <div class="card-header">
                                                     <legend class=" text-left">
                                                         WebRTC Codec Support
@@ -1349,7 +1349,7 @@
                                                 </div>
                                                 <div class="card-content">
                                                     <div *ngIf=isEnterpriseEdition class="form-group text-left">
-                                                        <div class="col-xs-12">
+                                                        <div class="col-12">
                                                                 <div class="checkbox">
                                                                     <input enabled id="h264Encoder" name="h264Encoder"
                                                                         [(ngModel)]="appSettings.h264Enabled"
@@ -1370,7 +1370,7 @@
                                                                 </div>
                                                                 <p class="category text-left">Explicitly required for MP4 Recording and HLS Streaming</p>  
                                                         </div>
-                                                        <div class="col-xs-12">
+                                                        <div class="col-12">
                                                                 <div class="checkbox">
                                                                     <input id="vp8Encoder" name="vp8Encoder"
                                                                         [(ngModel)]="appSettings.vp8Enabled"
@@ -1383,7 +1383,7 @@
                                                                 <p class="category text-left">Explicitly required for WebM Recording</p>  
                                                                 
                                                         </div>
-                                                        <div class="col-xs-12">
+                                                        <div class="col-12">
                                                             <div class="checkbox">
                                                                 <input id="av1Encoder" name="av1Encoder"
                                                                     [(ngModel)]="appSettings.av1Enabled"
@@ -1397,7 +1397,7 @@
                                                             
                                                         </div>
                                                         
-                                                        <div class="col-xs-12" style="margin-top:24px">
+                                                        <div class="col-12" style="margin-top:24px">
                                                                 <div *ngIf="appSettings.vp8Enabled && appSettings.h264Enabled" class="category text-left">
                                                                     <i class="fa fa-info-circle" style="font-size: 20px;color:#DD0330"></i>
                                                                     If you want to have both VP8 and H.264 streaming, you should add at least one adaptive bitrate below.
@@ -1406,7 +1406,7 @@
                                                         </div>
                                                     </div>
                                                     <div *ngIf=!isEnterpriseEdition class="form-group text-left">
-                                                        <div class="col-xs-12">
+                                                        <div class="col-12">
                                                             <label i18n="not Enterprise@@notEnterpriseEditionMessage">
                                                                 Get <a href="https://antmedia.io/#products">Enterprise
                                                                     Edition</a> to use other encoders different than
@@ -1427,12 +1427,12 @@
 
                                                     <div *ngIf=isEnterpriseEdition class="form-group">
 
-                                                        <div class="col-sm-12 col-md-10 text-left">
+                                                        <div class="col-md-12 col-lg-10 text-left">
 
                                                             <div *ngIf="encoderSettings != null && encoderSettings.length!=0" class="form-group">
 
-                                                                <label class="col-sm-5 control-label">Frame Rate(fps)</label>
-                                                                    <div class="col-sm-4">
+                                                                <label class="col-md-5 control-label">Frame Rate(fps)</label>
+                                                                    <div class="col-md-4">
                                                                       <input  id="webRTCFrameRate"
                                                                         #webRTCFrameRate="ngModel"
                                                                         [(ngModel)]="appSettings.webRTCFrameRate"
@@ -1459,17 +1459,17 @@
                                                     <div *ngIf="isEnterpriseEdition" class="form-group text-left">
 
                                                         <div *ngIf="encoderSettings != null && encoderSettings.length!=0">
-                                                                <div class="col-xs-4 col-sm-4 text-left">
-                                                                    <span class="help-block"
+                                                                <div class="col-4 col-md-4 text-left">
+                                                                    <span class="form-text"
                                                                         i18n="@@ResolutionHeight">Resolution</span>
                                                                 </div>
-                                                                <div class="col-xs-4 col-sm-3 text-left">
-                                                                    <span class="help-block"
+                                                                <div class="col-4 col-md-3 text-left">
+                                                                    <span class="form-text"
                                                                         i18n="@@ResolutionHeight">Video Bitrate
                                                                         (Kbps)</span>
                                                                 </div>
-                                                                <div class="col-xs-4 col-sm-3 text-left">
-                                                                    <span class="help-block"
+                                                                <div class="col-4 col-md-3 text-left">
+                                                                    <span class="form-text"
                                                                         i18n="@@ResolutionHeight">Audio Bitrate
                                                                         (Kbps)</span>
                                                                 </div>
@@ -1477,7 +1477,7 @@
 
                                                                 <ng-container>
                                                                 <div *ngFor="let encoderSetting of encoderSettings; let i = index">
-                                                                    <div class="col-xs-4 col-sm-4 text-left" style="margin-bottom:10px">
+                                                                    <div class="col-4 col-md-4 text-left" style="margin-bottom:10px">
 
                                                                             <select type="number" #resolution="ngModel"
                                                                                 [name]="'resolutionHeight'+i"
@@ -1504,7 +1504,7 @@
                                                                             </small>
 
                                                                         </div>
-                                                                        <div class="col-xs-4 col-sm-3 text-left" style="margin-bottom:10px">
+                                                                        <div class="col-4 col-md-3 text-left" style="margin-bottom:10px">
                                                                             <input #videobitrate="ngModel" type="number"
                                                                                 [min]="10" min="10"
                                                                                 [name]="'videobitrate'+i"
@@ -1518,7 +1518,7 @@
                                                                             </small>
                                                                         </div>
 
-                                                                        <div class="col-xs-4 col-sm-3 text-left" style="margin-bottom:10px">
+                                                                        <div class="col-4 col-md-3 text-left" style="margin-bottom:10px">
                                                                             <input #audiobitrate="ngModel" type="number"
                                                                                 [min]="10" min="10"
                                                                                 [name]="'audiobitrate'+i"
@@ -1534,7 +1534,7 @@
                                                                         </div>
 
 
-                                                                        <div class="col-xs-1 col-sm-1 text-left" style="margin-bottom:10px">
+                                                                        <div class="col-1 col-md-1 text-left" style="margin-bottom:10px">
                                                                             <button (click)="deleteStream(i)"
                                                                                 class="btn btn-icon btn-simple btn-danger btn-minus"
                                                                                 type="button">
@@ -1544,7 +1544,7 @@
                                                                     </div>
                                                                 </ng-container>
                                                         </div>
-                                                        <div class="col-sm-12 text-left col-md-12" style="margin-top:20px">
+                                                        <div class="col-md-12 text-left col-lg-12" style="margin-top:20px">
                                                             <button
                                                               (click)="addNewStream()" class="btn btn-default"
                                                                i18n="@@addNewStream" type="button">
@@ -1553,7 +1553,7 @@
                                                          </div>
                                                     </div>
                                                     <div *ngIf=!isEnterpriseEdition class="form-group text-left">
-                                                        <div class="col-xs-12">
+                                                        <div class="col-12">
                                                             <label i18n="not Enterprise@@notEnterpriseEditionMessage">
                                                                 Get <a href="https://antmedia.io/#products">Enterprise
                                                                     Edition</a> to use Adaptive Streaming feature.
@@ -1576,7 +1576,7 @@
                                                 <div *ngIf="appSettings.h264Enabled || appSettings.h264Enabled" class="card-content text-left">
 
                                                         <div class="form-group">
-                                                            <div class="col-sm-12 col-md-12 text-left">
+                                                            <div class="col-md-12 col-lg-12 text-left">
                                                                 <div class="checkbox">
 
                                                                     <input [(ngModel)]="appSettings.hlsMuxingEnabled"
@@ -1593,16 +1593,16 @@
                                                         </div>
 
                                                         <div class="form-group">
-                                                            <div class="col-sm-12 text-left col-md-12">
+                                                            <div class="col-md-12 text-left col-lg-12">
 
 
-                                                                <label class="col-sm-12 col-md-3 control-label"
+                                                                <label class="col-md-12 col-lg-3 control-label"
                                                                     style="min-width: 160px; "
                                                                     i18n="@@HLSSegmentListSize">Segment List
                                                                     Size</label>
 
 
-                                                                <div class="col-sm-12 text-left col-md-3">
+                                                                <div class="col-md-12 text-left col-lg-3">
                                                                     <input style="min-width: 125px;"
                                                                         #hlsListSize="ngModel"
                                                                         [(ngModel)]="appSettings.hlsListSize"
@@ -1618,13 +1618,13 @@
                                                         </div>
 
                                                         <div class="form-group">
-                                                            <div class="col-sm-12 text-left col-md-12">
+                                                            <div class="col-md-12 text-left col-lg-12">
 
-                                                                <label class="col-sm-12 col-md-3 control-label"
+                                                                <label class="col-md-12 col-lg-3 control-label"
                                                                     style="min-width: 160px; "
                                                                     i18n="@@HLSSegmentDuration">Segment Duration</label>
 
-                                                                <div class="col-sm-12 text-left col-md-3">
+                                                                <div class="col-md-12 text-left col-lg-3">
                                                                     <input style="min-width: 125px;" #hlsTime="ngModel"
                                                                         [(ngModel)]="appSettings.hlsTime"
                                                                         class="form-control" name="hlsTime" required
@@ -1638,7 +1638,7 @@
                                                         </div>
 
                                                         <div class="form-group">
-                                                            <div class="col-sm-12 col-md-12 text-left">
+                                                            <div class="col-md-12 col-lg-12 text-left">
                                                                 <div class="checkbox">
 
                                                                     <input [(ngModel)]="appSettings.deleteHLSFilesOnEnded"
@@ -1670,7 +1670,7 @@
                                                 </div>
 
                                                 <div *ngIf=!isEnterpriseEdition class="form-group text-left" style="margin-left:0px;">
-                                                    <div class="col-xs-12">
+                                                    <div class="col-12">
                                                         <label i18n="not Enterprise@@notEnterpriseEditionMessage">
                                                             Get <a href="https://antmedia.io/#products">Enterprise
                                                                 Edition</a> to use DASH Streaming feature.
@@ -1681,7 +1681,7 @@
                                                 <div *ngIf="(appSettings.h264Enabled || appSettings.h265Enabled) && isEnterpriseEdition" class="card-content text-left">
 
                                                         <div class="form-group">
-                                                            <div class="col-sm-12 col-md-12 text-left">
+                                                            <div class="col-md-12 col-lg-12 text-left">
                                                                 <div class="checkbox">
 
                                                                     <input [(ngModel)]="appSettings.dashMuxingEnabled"
@@ -1698,15 +1698,15 @@
                                                         </div>
 
                                                         <div class="form-group">
-                                                            <div class="col-sm-12 text-left col-md-12">
+                                                            <div class="col-md-12 text-left col-lg-12">
 
 
-                                                                <label class="col-sm-12 col-md-3 control-label"
+                                                                <label class="col-md-12 col-lg-3 control-label"
                                                                     style="min-width: 160px; "
                                                                     i18n="@@dashSegDuration">Segment Duration</label>
 
 
-                                                                <div class="col-sm-12 text-left col-md-3">
+                                                                <div class="col-md-12 text-left col-lg-3">
                                                                     <input style="min-width: 125px;"
                                                                         #dashSegDuration="ngModel"
                                                                         [(ngModel)]="appSettings.dashSegDuration"
@@ -1722,13 +1722,13 @@
                                                         </div>
 
                                                         <div class="form-group">
-                                                            <div class="col-sm-12 text-left col-md-12">
+                                                            <div class="col-md-12 text-left col-lg-12">
 
-                                                                <label class="col-sm-12 col-md-3 control-label"
+                                                                <label class="col-md-12 col-lg-3 control-label"
                                                                     style="min-width: 160px; "
                                                                     i18n="@@DASHSegmentDuration">Fragment Duration</label>
 
-                                                                <div class="col-sm-12 text-left col-md-3">
+                                                                <div class="col-md-12 text-left col-lg-3">
                                                                     <input style="min-width: 125px;" #dashFragmentDuration="ngModel"
                                                                         [(ngModel)]="appSettings.dashFragmentDuration"
                                                                         class="form-control" name="dashFragmentDuration" required
@@ -1742,7 +1742,7 @@
                                                         </div>
 
                                                         <div class="form-group">
-                                                            <div class="col-sm-12 col-md-12 text-left">
+                                                            <div class="col-md-12 col-lg-12 text-left">
                                                                 <div class="checkbox">
 
                                                                     <input [(ngModel)]="appSettings.lLDashEnabled"
@@ -1760,7 +1760,7 @@
                                                         </div>
 
                                                         <div class="form-group">
-                                                            <div class="col-sm-12 col-md-12 text-left">
+                                                            <div class="col-md-12 col-lg-12 text-left">
                                                                 <div class="checkbox">
 
                                                                     <input [(ngModel)]="appSettings.lLHLSEnabled"
@@ -1779,7 +1779,7 @@
                                                         </div>
 
                                                         <div class="form-group">
-                                                            <div class="col-sm-12 col-md-12 text-left">
+                                                            <div class="col-md-12 col-lg-12 text-left">
                                                                 <div class="checkbox">
 
                                                                     <input [(ngModel)]="appSettings.deleteDASHFilesOnEnded"
@@ -1807,11 +1807,11 @@
                                                     <div class="card-content">
                                                         <div class="form-group">
 
-                                                            <div class="col-sm-12 col-md-12 text-left">
+                                                            <div class="col-md-12 col-lg-12 text-left">
 
                                                                 <div *ngIf=!isEnterpriseEdition
                                                                     class="form-group text-left">
-                                                                    <div class="col-xs-12">
+                                                                    <div class="col-12">
                                                                         <label
                                                                             i18n="not Enterprise@@notEnterpriseEditionMessage">
                                                                             Get <a
@@ -1824,7 +1824,7 @@
 
                                                                 <div class="form-group">
                                                                     <div class="text-left" *ngIf=isEnterpriseEdition>
-                                                                        <div class="col-sm-12 col-md-12">
+                                                                        <div class="col-md-12 col-lg-12">
                                                                             <div class="checkbox">
 
                                                                                 <input
@@ -1849,7 +1849,7 @@
                                                                 </div>
                                                                 <div class="form-group">
                                                                     <div class="text-left" *ngIf=isEnterpriseEdition>
-                                                                        <div class="col-sm-12 col-md-12">
+                                                                        <div class="col-md-12 col-lg-12">
                                                                             <div class="checkbox">
 
                                                                                 <input
@@ -1873,12 +1873,12 @@
                                                                 <div class="form-group">
 
                                                                     <label
-                                                                        class="col-sm-12 col-md-3 col-lg-3 control-label"
+                                                                        class="col-md-12 col-lg-3 col-xl-3 control-label"
                                                                         style="min-width: 190px; ">VoD
                                                                         Streaming Folder</label>
 
 
-                                                                    <div class="col-sm-12 col-md-9 col-lg-6 text-left">
+                                                                    <div class="col-md-12 col-lg-9 col-xl-6 text-left">
                                                                         <input type="text" name="vodFolderPath"
                                                                             placeholder="Write full path of VoD folder"
                                                                             class="form-control"
@@ -1895,11 +1895,11 @@
                                                                 <div class="form-group">
 
                                                                     <label
-                                                                            class="col-sm-12 col-md-3 col-lg-3 control-label"
+                                                                            class="col-md-12 col-lg-3 col-xl-3 control-label"
                                                                             style="min-width: 190px; ">Webhook URL</label>
 
 
-                                                                    <div class="col-sm-12 col-md-9 col-lg-6 text-left">
+                                                                    <div class="col-md-12 col-lg-9 col-xl-6 text-left">
                                                                         <input type="text" name="listenerHookURLPath"
                                                                                placeholder="Write Webhook URL"
                                                                                class="form-control"
@@ -1919,7 +1919,7 @@
                                                     </div>
                                                 </div>
                                             </div>
-                                            <div class="col-sm-12 col-md-6">
+                                            <div class="col-md-12 col-lg-6">
                                                 <div class="card-header">
                                                     <legend class=" text-left">
                                                         WebRTC Data Channel
@@ -1928,7 +1928,7 @@
                                                 <div class="card-content text-left">
                                                     <div *ngIf=isEnterpriseEdition >
                                                         <div class="form-group">
-                                                            <div class="col-xs-12">
+                                                            <div class="col-12">
                                                                 <div class="checkbox">
                                                                     <input enabled id="dataChannelEnabled"
                                                                         name="dataChannelEnabled"
@@ -1942,9 +1942,9 @@
                                                             </div>   
                                                         </div>
                                                         <div class="form-group ">
-                                                            <div class="col-xs-12" *ngIf="appSettings.dataChannelEnabled">
+                                                            <div class="col-12" *ngIf="appSettings.dataChannelEnabled">
                                                                 <label class="control-label">Player's messages are distributed to</label>
-                                                                <div class="col-xs-10">
+                                                                <div class="col-10">
                                                                     <div class="radio">
                                                                         <input type="radio" id="noneRadioDistribution" [(ngModel)]="appSettings.dataChannelPlayerDistribution" name="playerDistribution" value="none">
                                                                         <label for="noneRadioDistribution">Nobody</label>
@@ -1962,7 +1962,7 @@
                                                         </div>
                                                     </div>
                                                     <div *ngIf=!isEnterpriseEdition class="form-group text-left">
-                                                        <div class="col-xs-12">
+                                                        <div class="col-12">
                                                             <label i18n="not Enterprise@@notEnterpriseEditionMessage">
                                                                 Get <a href="https://antmedia.io/#products">Enterprise
                                                                     Edition</a> to use WebRTC real time Data Channel
@@ -1979,13 +1979,13 @@
                                                 </div>
                                                 <div class="card-content text-left">
                                                     <div class="form-group">
-                                                        <div *ngIf="!appSettings.h264Enabled && !appSettings.h265Enabled" class="col-xs-12 card-content category text-left" style="font-size:16px" >
+                                                        <div *ngIf="!appSettings.h264Enabled && !appSettings.h265Enabled" class="col-12 card-content category text-left" style="font-size:16px" >
                                                             <i
                                                                 class="fa fa-exclamation-circle"></i>
                                                                 H.264 or H.265 is not enabled. Please enable H.264 or H.265 for MP4 Recording
                                                         </div>
                                                         <div *ngIf="appSettings.h264Enabled || appSettings.h265Enabled">
-                                                            <div class="col-xs-12">
+                                                            <div class="col-12">
                                                                 <div class="checkbox">
                                                                     <input
                                                                         [(ngModel)]="appSettings.mp4MuxingEnabled"
@@ -2000,13 +2000,13 @@
                                                             </div>
                                                         </div>
 
-                                                        <div *ngIf="!appSettings.vp8Enabled && !appSettings.av1Enabled" class="col-xs-12 card-content category text-left" style="font-size:16px" >
+                                                        <div *ngIf="!appSettings.vp8Enabled && !appSettings.av1Enabled" class="col-12 card-content category text-left" style="font-size:16px" >
                                                             <i 
                                                                 class="fa fa-exclamation-circle"></i> 
                                                                 VP8 or AV1 is not enabled. Please enable VP8 or AV1 for WebM Recording
                                                         </div>
                                                         <div *ngIf="appSettings.vp8Enabled || appSettings.av1Enabled">
-                                                            <div class="col-xs-12">
+                                                            <div class="col-12">
                                                                 <div class="checkbox">
                                                                     <input
                                                                         [(ngModel)]="appSettings.webMMuxingEnabled"
@@ -2022,7 +2022,7 @@
                                                         </div>
                                                         
                                                             
-                                                            <div class="col-xs-12"> 
+                                                            <div class="col-12"> 
                                                                     <div class="checkbox">
                                                                         <input
                                                                             [(ngModel)]="appSettings.s3RecordingEnabled"
@@ -2042,11 +2042,11 @@
 
                                                                     <div *ngIf="appSettings.s3RecordingEnabled" class="form-group">
                                                                 
-                                                                        <div class="col-sm-12 text-left col-md-12">
-                                                                            <label class="col-sm-12 col-md-3 control-label"
+                                                                        <div class="col-md-12 text-left col-lg-12">
+                                                                            <label class="col-md-12 col-lg-3 control-label"
                                                                                 style="min-width: 160px; "
                                                                                 i18n="@@s3AccessKey">Access Key*</label>
-                                                                            <div class="col-sm-12 text-left col-md-10">
+                                                                            <div class="col-md-12 text-left col-lg-10">
                                                                                 <input style="min-width: 125px;"
                                                                                     #s3AccessKey="ngModel"
                                                                                     [(ngModel)]="appSettings.s3AccessKey"
@@ -2056,11 +2056,11 @@
                                                                             </div>
                                                                         </div>
                                                                                                                                         
-                                                                        <div class="col-sm-12 text-left col-md-12">
-                                                                            <label class="col-sm-12 col-md-3 control-label"
+                                                                        <div class="col-md-12 text-left col-lg-12">
+                                                                            <label class="col-md-12 col-lg-3 control-label"
                                                                                 style="min-width: 160px; "
                                                                                 i18n="@@s3SecretKey">Secret Key*</label>
-                                                                            <div class="col-sm-12 text-left col-md-10">
+                                                                            <div class="col-md-12 text-left col-lg-10">
                                                                                 <input style="min-width: 125px;"
                                                                                     #s3SecretKey="ngModel"
                                                                                     [(ngModel)]="appSettings.s3SecretKey"
@@ -2069,11 +2069,11 @@
                                                                             </div>
                                                                         </div>
             
-                                                                        <div class="col-sm-12 text-left col-md-12">
-                                                                            <label class="col-sm-12 col-md-3 control-label"
+                                                                        <div class="col-md-12 text-left col-lg-12">
+                                                                            <label class="col-md-12 col-lg-3 control-label"
                                                                                 style="min-width: 160px; "
                                                                                 i18n="@@s3RegionName">Region Name</label>
-                                                                            <div class="col-sm-12 text-left col-md-10">
+                                                                            <div class="col-md-12 text-left col-lg-10">
                                                                                 <input style="min-width: 125px;"
                                                                                     #s3RegionName="ngModel"
                                                                                     [(ngModel)]="appSettings.s3RegionName"
@@ -2082,11 +2082,11 @@
                                                                             </div>
                                                                         </div>
             
-                                                                        <div class="col-sm-12 text-left col-md-12">
-                                                                            <label class="col-sm-12 col-md-3 control-label"
+                                                                        <div class="col-md-12 text-left col-lg-12">
+                                                                            <label class="col-md-12 col-lg-3 control-label"
                                                                                 style="min-width: 160px; "
                                                                                 i18n="@@s3BucketName">Bucket Name*</label>
-                                                                            <div class="col-sm-12 text-left col-md-10">
+                                                                            <div class="col-md-12 text-left col-lg-10">
                                                                                 <input style="min-width: 125px;"
                                                                                     #s3BucketName="ngModel"
                                                                                     [(ngModel)]="appSettings.s3BucketName"
@@ -2102,11 +2102,11 @@
             
                                                                         </div>
         
-                                                                        <div class="col-sm-12 text-left col-md-12">
-                                                                            <label class="col-sm-12 col-md-3 control-label"
+                                                                        <div class="col-md-12 text-left col-lg-12">
+                                                                            <label class="col-md-12 col-lg-3 control-label"
                                                                                 style="min-width: 160px; "
                                                                                 i18n="@@s3Endpoint">Endpoint</label>
-                                                                            <div class="col-sm-12 text-left col-md-10">
+                                                                            <div class="col-md-12 text-left col-lg-10">
                                                                                 <input style="min-width: 125px;"
                                                                                     #s3Endpoint="ngModel"
                                                                                     [(ngModel)]="appSettings.s3Endpoint"
@@ -2115,11 +2115,11 @@
                                                                                     />
                                                                             </div>
                                                                         </div>
-                                                                        <div class="col-sm-12 text-left col-md-12">
-                                                                            <label class="col-sm-12 col-md-3 control-label">
+                                                                        <div class="col-md-12 text-left col-lg-12">
+                                                                            <label class="col-md-12 col-lg-3 control-label">
                                                                                 Permission
                                                                             </label>
-                                                                            <div class="col-sm-12 col-md-10 text-left">
+                                                                            <div class="col-md-12 col-lg-10 text-left">
                                                                                 <select  [(ngModel)]="appSettings.s3Permission"  #s3Permission="ngModel"                                                                             
                                                                                     class="dropdown-toggle form-control"  name="s3Permission"
                                                                                     >
@@ -2143,7 +2143,7 @@
                                                        
 
                                                         <div>
-                                                            <div class="col-xs-12">
+                                                            <div class="col-12">
                                                                 <div class="checkbox">
 
                                                                     <input
@@ -2174,7 +2174,7 @@
                                                     <div class="form-group">
 
                                                         <div *ngIf=!isEnterpriseEdition class="text-left">
-                                                            <div class="col-xs-12">
+                                                            <div class="col-12">
                                                                 <label
                                                                     i18n="not Enterprise@@notEnterpriseEditionMessage">
                                                                     Get <a
@@ -2184,7 +2184,7 @@
                                                             </div>
                                                         </div>
 
-                                                        <div *ngIf=isEnterpriseEdition class="col-xs-12">
+                                                        <div *ngIf=isEnterpriseEdition class="col-12">
                                                             <label>One-time Tokens*</label>
                                                             <div class="checkbox" style="margin-left: 10px;">
                                                                 <input [(ngModel)]="appSettings.publishTokenControlEnabled" 
@@ -2216,7 +2216,7 @@
                                                             </div>
                                                         </div>
                                         
-                                                        <div *ngIf=isEnterpriseEdition class="col-xs-12 " style="margin-top:12px">
+                                                        <div *ngIf=isEnterpriseEdition class="col-12 " style="margin-top:12px">
                                                             <label>Time-based One-time Password(TOTP)*</label>
 
                                                             <div class="checkbox" style="margin-left: 1dvb;" >
@@ -2234,7 +2234,7 @@
                                                                 </label>                                                                
                                                             </div>
                                                             <div *ngIf="appSettings.enableTimeTokenForPublish && isEnterpriseEdition"
-                                                                 class="col-xs-12" style="margin-top:12px">
+                                                                 class="col-12" style="margin-top:12px">
                                                                 <label i18n="@@jwtFilter">
                                                                     Secret for TOTP Publishing
                                                                 </label>
@@ -2247,7 +2247,7 @@
                                                                               rows="1">{{appSettings.timeTokenSecretForPublish}}
                                                                     </textarea>
                                                                     <button
-                                                                            (click)="setTOTPSecretForPublishing(6)" class="btn pull-right btn-default" style="margin:5px"
+                                                                            (click)="setTOTPSecretForPublishing(6)" class="btn float-right btn-default" style="margin:5px"
                                                                             type="button">
                                                                         Generate
                                                                     </button>
@@ -2268,7 +2268,7 @@
                                                                 </label>                                                                
                                                             </div>
 
-                                                            <div *ngIf="appSettings.enableTimeTokenForPlay && isEnterpriseEdition" class="col-xs-12" style="margin-top:12px">
+                                                            <div *ngIf="appSettings.enableTimeTokenForPlay && isEnterpriseEdition" class="col-12" style="margin-top:12px">
                                                                 <label i18n="@@jwtFilter">
                                                                     Secret for TOTP Playing
                                                                 </label>
@@ -2281,7 +2281,7 @@
                                                                               rows="1">{{appSettings.timeTokenSecretForPlay}}
                                                                     </textarea>
                                                                     <button
-                                                                            (click)="setTOTPSecretForPlaying(6)" class="btn pull-right btn-default" style="margin:5px"
+                                                                            (click)="setTOTPSecretForPlaying(6)" class="btn float-right btn-default" style="margin:5px"
                                                                             type="button">
                                                                         Generate
                                                                     </button>
@@ -2290,7 +2290,7 @@
                                                         </div>
 
                                                         <div *ngIf=!isEnterpriseEdition class="text-left">
-                                                            <div class="col-xs-12">
+                                                            <div class="col-12">
                                                                 <label
                                                                         i18n="not Enterprise@@notEnterpriseEditionMessage">
                                                                     Get <a
@@ -2302,7 +2302,7 @@
 
 
                                                         <div *ngIf=!isEnterpriseEdition class="text-left">
-                                                            <div class="col-xs-12">
+                                                            <div class="col-12">
                                                                 <label
                                                                         i18n="not Enterprise@@notEnterpriseEditionMessage">
                                                                     Get <a
@@ -2312,7 +2312,7 @@
                                                             </div>
                                                         </div>
 
-                                                        <div *ngIf="isEnterpriseEdition" class="col-xs-12 " style="margin-top:12px">
+                                                        <div *ngIf="isEnterpriseEdition" class="col-12 " style="margin-top:12px">
                                                             <label>JWT Tokens*</label>
                                                             <div class="checkbox" style="margin-left: 12px;" >
                                                                 <input [(ngModel)]="appSettings.publishJwtControlEnabled"
@@ -2346,7 +2346,7 @@
                                                                 </label>
                                                                
                                                             </div>
-                                                            <div *ngIf="appSettings.publishJwtControlEnabled || appSettings.playJwtControlEnabled && isEnterpriseEdition" class="col-xs-12" style="margin-top:12px">
+                                                            <div *ngIf="appSettings.publishJwtControlEnabled || appSettings.playJwtControlEnabled && isEnterpriseEdition" class="col-12" style="margin-top:12px">
                                                                 <label i18n="@@jwtFilter">
                                                                     Secret key for JWT Tokens<a
                                                                         matTooltip="Please enter at least 32 character"><i
@@ -2365,7 +2365,7 @@
                                                                         JWT Stream Secret Key should at least 32 character
                                                                     </small>
                                                                     <button
-                                                                            (click)="setJwtStreamFilterString(32)" class="btn pull-right btn-default" style="margin:5px"
+                                                                            (click)="setJwtStreamFilterString(32)" class="btn float-right btn-default" style="margin:5px"
                                                                             type="button">
                                                                         Generate
                                                                     </button>
@@ -2373,11 +2373,11 @@
                                                             </div>
                                                         </div>
 
-                                                        <div *ngIf="isEnterpriseEdition" class="col-xs-12 " style="margin-top:12px;margin-bottom: 12px;">
+                                                        <div *ngIf="isEnterpriseEdition" class="col-12 " style="margin-top:12px;margin-bottom: 12px;">
                                                             <small>*One Token Type at a Time for Publish or Play</small>
                                                         </div>
 
-                                                        <div class="col-xs-12" style="margin-top:12px">
+                                                        <div class="col-12" style="margin-top:12px">
                                                             <label>
                                                                General
                                                             </label>
@@ -2407,7 +2407,7 @@
 
                                                 <div class="card-content text-left">
                                                     <div class="form-group">
-                                                        <div class="col-xs-12" style="margin-top:12px">
+                                                        <div class="col-12" style="margin-top:12px">
                                                             <div class="checkbox">
                                                                 <input [(ngModel)]="appSettings.ipFilterEnabled"
                                                                        id="ipFilter"
@@ -2424,7 +2424,7 @@
                                                             </div>
                                                         </div>
 
-                                                        <div *ngIf=appSettings.ipFilterEnabled class="col-xs-12" style="margin-top:12px">
+                                                        <div *ngIf=appSettings.ipFilterEnabled class="col-12" style="margin-top:12px">
                                                             <label i18n="@@remoteAllowedCIDR">
                                                                 CIDR notations (comma-separated) <a
                                                                     matTooltip="If you delete 127.0.0.1, localhost web panel will no longer work. Write access IP Address like: 127.0.0.1,192.168.1.1/24,34.22.16.222"><i
@@ -2441,7 +2441,7 @@
                                                             </div>
                                                         </div>
 
-                                                        <div class="col-xs-12" style="margin-top:12px">
+                                                        <div class="col-12" style="margin-top:12px">
                                                             <div class="checkbox">
                                                                 <input [(ngModel)]="appSettings.jwtControlEnabled"
                                                                        id="jwtFilter"
@@ -2459,7 +2459,7 @@
                                                             </div>
                                                         </div>
 
-                                                        <div *ngIf=appSettings.jwtControlEnabled class="col-xs-12" style="margin-top:12px">
+                                                        <div *ngIf=appSettings.jwtControlEnabled class="col-12" style="margin-top:12px">
                                                             <label i18n="@@jwtFilter">
                                                                 Secret key for JWT Filter<a
                                                                     matTooltip="Please enter at least 32 character"><i
@@ -2478,7 +2478,7 @@
                                                                     JWT Secret Key should at least 32 character
                                                                 </small>
                                                                 <button
-                                                                (click)="setJwtRestFilterString(32)" class="btn pull-right btn-default" style="margin:5px"
+                                                                (click)="setJwtRestFilterString(32)" class="btn float-right btn-default" style="margin:5px"
                                                                 type="button">
                                                                  Generate
                                                               </button>
@@ -2494,12 +2494,12 @@
                                                 </div>
                                                 <div class="card-content text-left">
                                                     <div class="form-group">
-                                                        <div class="col-xs-12">
+                                                        <div class="col-12">
                                                             <label style="font-size: 18px">
                                                                 Firebase Cloud Messaging
                                                             </label>
                                                         </div>
-                                                        <div class="col-xs-12">
+                                                        <div class="col-12">
                                                             <label for="fcmPrivateKeyJSON">
                                                                 Private Key JSON
                                                             </label>
@@ -2517,12 +2517,12 @@
                                                     </div>
 
                                                     <div class="form-group">
-                                                        <div class="col-xs-12">
+                                                        <div class="col-12">
                                                             <label style="font-size: 18px;margin-top: 25px;">
                                                                 Apple Push Notification
                                                             </label>
                                                         </div>
-                                                        <div class="col-xs-12">
+                                                        <div class="col-12">
                                                             <label>
                                                                 Team ID
                                                             </label>
@@ -2535,7 +2535,7 @@
                                                                           />
                                                             </div>
                                                         </div>
-                                                        <div class="col-xs-12">
+                                                        <div class="col-12">
                                                             <label>
                                                                 Key ID
                                                             </label>
@@ -2548,7 +2548,7 @@
                                                                           />
                                                             </div>
                                                         </div>
-                                                        <div class="col-xs-12">
+                                                        <div class="col-12">
                                                             <label>
                                                                 Private Key                                                            
                                                             </label>
@@ -2562,7 +2562,7 @@
                                                                 </textarea>
                                                             </div>
                                                         </div>
-                                                        <div class="col-xs-12">
+                                                        <div class="col-12">
                                                             <label>
                                                                 APN Server
                                                             </label>
@@ -2582,7 +2582,7 @@
 
                                             </div>
 
-                                            <div class="col-sm-12 col-md-12">
+                                            <div class="col-md-12 col-lg-12">
                                                 <div class="text-center">
                                                                                                      
                                                     <button class="btn btn-info" i18n="@@saveForm" style="margin: 15px"
@@ -2601,7 +2601,7 @@
                                 </form>
 
                                 <div *ngIf=isJsonUpdate class="row">
-                                    <div class="col-sm-12 col-md-12">
+                                    <div class="col-md-12 col-lg-12">
                                         <div class="card-header">
                                             <legend class="text-left" i18n="@@settingsJson">
                                                 AppSettings - <a target="_blank" style="font-size:20px" href="https://antmedia.io/javadoc/io/antmedia/AppSettings.html">Documentation</a>
@@ -2619,7 +2619,7 @@
                                                 </fieldset>
                                         </div>
 
-                                        <div class="col-sm-12 col-md-12">
+                                        <div class="col-md-12 col-lg-12">
                                             <div class="text-center">                                           
                                                 <button (click)="updateSettingsByJson()" class="btn btn-info" style="margin: 15px">Save
                                                 </button>
