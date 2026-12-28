@@ -22,7 +22,7 @@
 </nav>
 
 <div class="wrapper wrapper-full-page">
-    <div class="full-page login-page" data-color="" data-image="../../assets/img/background/background-2.jpg">
+    <div class="full-page login-page" data-color="" data-image="assets/img/background/background-2.jpg">
     <!--   you can change the color of the filter page using: data-color="blue | azure | green | orange | red | purple" -->
         <div class="content">
             <div class="container">
@@ -30,7 +30,7 @@
                     <div class="col-lg-4 col-md-6 offset-lg-4 offset-md-3" *ngIf="!firstLogin">
                         <div class="panel-switch" *ngIf="rebornSwitcher">
                             <span class="panel-switch-opt panel-switch-on">Classic</span>
-                            <a class="panel-switch-opt panel-switch-new" href="/reborn-panel/">New UI <span class="panel-switch-tag">BETA</span></a>
+                            <a class="panel-switch-opt panel-switch-new" [href]="newPanelUrl">New UI</a>
                         </div>
                         <form (ngSubmit)="loginUser()">
                             <div class="card" data-background="color" data-color="blue">
