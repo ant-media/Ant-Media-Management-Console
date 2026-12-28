@@ -1,43 +1,34 @@
-<nav #navbar class="navbar navbar-default">
+<nav #navbar class="navbar navbar-expand-lg navbar-light">
     <div class="container-fluid">
         <div class="navbar-minimize">
             <button id="minimizeSidebar" class="btn btn-fill btn-icon">
                 <i class="ti-more-alt"></i>
             </button>
         </div>
-        <div class="navbar-header">
-            <button type="button" class="navbar-toggle" (click)="sidebarToggle()">
-                <span class="sr-only" i18n="@@toggleNavigation">Toggle navigation</span>
-                <span class="icon-bar bar1"></span>
-                <span class="icon-bar bar2"></span>
-                <span class="icon-bar bar3"></span>
-            </button>
-            <a class="navbar-brand">{{getTitle()}}</a>
-        </div>
+        <a class="navbar-brand">{{getTitle()}}</a>
+        <button type="button" class="navbar-toggler" (click)="sidebarToggle()">
+            <span class="sr-only" i18n="@@toggleNavigation">Toggle navigation</span>
+            <span class="navbar-toggler-icon"></span>
+        </button>
         <div class="collapse navbar-collapse">
-            <div class="" *ngIf="isMobileMenu()">
+            <div class="ml-auto" *ngIf="isMobileMenu()">
 
-                <ul class="nav navbar-nav navbar-right">
-                    <li class="dropdown">
-                        <a href="#notifications" class="dropdown-toggle btn-magnify" data-toggle="dropdown">
+                <ul class="nav navbar-nav">
+                    <li class="nav-item dropdown">
+                        <a href="#notifications" class="nav-link dropdown-toggle btn-magnify" data-toggle="dropdown">
                             <i class="ti-user"></i>
                             <span class="notification"></span>
-                            <b class="caret"></b>
-                            <p class="hidden-md hidden-lg">
-
-
-                            </p>
                         </a>
-                        <ul class="dropdown-menu">
+                        <ul class="dropdown-menu dropdown-menu-right">
                             <li>
-                                <a routerLink="/pages/changepass" routerLinkActive="active">
+                                <a class="dropdown-item" routerLink="/pages/changepass" routerLinkActive="active">
                                     <i class="ti-angle-double-right"></i>
                                     <ng-container i18n="@@changePassword">Change Password</ng-container>
                                 </a>
 
                             </li>
                             <li class="text-left">
-                                <a routerLink="/pages/login" routerLinkActive="active">
+                                <a class="dropdown-item" routerLink="/pages/login" routerLinkActive="active">
 
                                     <i class="ti-angle-double-right"></i>
                                     <ng-container i18n="@@logout">Logout</ng-container>

@@ -35,7 +35,8 @@
             ],
             "assets": [
               "src/assets",
-              "src/favicon.ico"
+              "src/favicon.ico",
+              { "glob": "bootstrap.min.css*", "input": "node_modules/bootstrap/dist/css", "output": "assets/css" }
             ],
             "styles": [
               "src/styles.css",

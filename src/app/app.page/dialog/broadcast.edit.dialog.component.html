@@ -83,11 +83,11 @@
                 
 
                 <div class="form-group text-left" *ngIf="data.videoServiceEndpoints.length>0">
-                    <label class="col-sm-12" style="padding-left:0px" i18n="@@newLiveStreamSocialShare">Share</label>
+                    <label class="col-md-12" style="padding-left:0px" i18n="@@newLiveStreamSocialShare">Share</label>
 
                     <ng-container *ngFor="let endpoint of data.videoServiceEndpoints; let i = index">
 
-                        <div class="col-sm-4 text-left checkbox vcenter" style="margin-top:5px">
+                        <div class="col-md-4 text-left checkbox vcenter" style="margin-top:5px">
 
                             <input [id]="endpoint.id" [name]="endpoint.id" type="checkbox"
                                    [(ngModel)]="shareEndpoint[i]">
